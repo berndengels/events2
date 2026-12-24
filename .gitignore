@@ -24,10 +24,10 @@ yarn-error.log
 /stuff/
 /public/info.php
 /.htaccess
-/public_html/
+/public/mix-manifest.json
 /public/vendor/
-public_html
 /composer.lock
 /public/webfonts/
 /public/fonts/
 /package-lock.json
+/Envoy.blade.php
