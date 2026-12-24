@@ -11,7 +11,7 @@
         <div class="eventHeader">
 
             <div class="">
-                <h3>{{ $event->getEventDate()->formatLocalized('%A') }} {{ $event->getEventDate()->formatLocalized('%d.%m.%Y') }} {{ $event->getEventTime() }} Uhr <span class="category">{{ $event->getCategory()->name }}</span></h3>
+                <h3>{{ $event->getEventDate()->isoFormat('%A') }} {{ $event->getEventDate()->isoFormat('%d.%m.%Y') }} {{ $event->getEventTime() }} Uhr <span class="category">{{ $event->getCategory()->name }}</span></h3>
             </div>
 
             @if($event->getTheme())

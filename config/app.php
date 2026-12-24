@@ -185,7 +185,6 @@ return [
         Jenssegers\Agent\AgentServiceProvider::class,
         Anhskohbo\NoCaptcha\NoCaptchaServiceProvider::class,
 //		Biscolab\ReCaptcha\ReCaptchaServiceProvider::class,
-        Srmklive\PayPal\Providers\PayPalServiceProvider::class,
     ],
 
     /*
@@ -245,7 +244,6 @@ return [
         'Menu'          => Lavary\Menu\Facade::class,
 		'Curl'			=> Ixudra\Curl\Facades\Curl::class,
 		'Newsletter' 	=> Spatie\Newsletter\NewsletterFacade::class,
-        'PayPal'        => Srmklive\PayPal\Facades\PayPal::class,
 //        'PDF'           => Barryvdh\DomPDF\Facade::class,
     ],
 

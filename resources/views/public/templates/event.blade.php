@@ -7,8 +7,8 @@
 
         <div class="accordion-button subHeader m-0 p-0" data-bs-toggle="collapse" data-bs-target="#{{ $event->getId() }}" aria-expanded="true" aria-controls="collapseOne">
             Index: {{ $index }}:
-            <span class="ml-2">{{ $event->getEventDate()->formatLocalized('%A') }}</span>
-            <span class="ml-1">{{ $event->getEventDate()->formatLocalized('%d.%m.') }}</span>
+            <span class="ml-2">{{ $event->getEventDate()->isoFormat('%A') }}</span>
+            <span class="ml-1">{{ $event->getEventDate()->isoFormat('%d.%m.') }}</span>
             <span class="ml-1">{{ $event->getEventTime() }} Uhr</span>
 
             @if($event->getCategory())

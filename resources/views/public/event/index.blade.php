@@ -24,14 +24,14 @@
 
                             <div class="dateWrapper col-4 col-md-3">
                                 <div class="weekday col-12">
-                                    <a data-toggle="collapse" href="#{{ $event->getDomId() }}">{{ $event->getEventDate()->formatLocalized('%A') }}</a>
+                                    <a data-toggle="collapse" href="#{{ $event->getDomId() }}">{{ $event->getEventDate()->isoFormat('%A') }}</a>
                                 </div>
                                 @if($event->getCategory())
                                     <ion-icon name="{{ $event->getCategory()->icon }}"></ion-icon>
                                 @endif
 
                                 <div class="eventDate col-6">
-                                    <a data-toggle="collapse" href="#{{ $event->getDomId() }}">{{ $event->getEventDate()->formatLocalized('%d.%m.%Y') }}</a>
+                                    <a data-toggle="collapse" href="#{{ $event->getDomId() }}">{{ $event->getEventDate()->isoFormat('%d.%m.%Y') }}</a>
                                 </div>
                                 <div class="eventTime col-6">
                                     <a data-toggle="collapse" href="#{{ $event->getDomId() }}">{{ $event->getEventTime() }} Uhr</a>

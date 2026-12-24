@@ -8,12 +8,10 @@
     ],
     "license": "MIT",
     "require": {
-        "php": "^8.2|^8.3|^8.4",
+        "php": "^8.4",
         "anhskohbo/no-captcha": "*",
-        "berndengels/laravel-email-exceptions": "*",
         "eluceo/ical": "*",
         "eternicode/bootstrap-datepicker": "*",
-        "fruitcake/laravel-cors": "*",
         "garygreen/pretty-routes": "^1.0",
         "guzzlehttp/guzzle": "*",
         "intervention/image": "*",
@@ -23,28 +21,19 @@
         "kris/laravel-form-builder": "*",
         "kyslik/column-sortable": "*",
         "laravel/cashier": "*",
-        "laravel/framework": "^v10.48",
+        "laravel/framework": "^11.0",
         "laravel/sanctum": "*",
         "laravel/scout": "*",
         "laravel/tinker": "*",
         "laravel/ui": "*",
         "lavary/laravel-menu": "*",
         "nesbot/carbon": "*",
-        "protonemedia/laravel-form-components": "*",
-        "spatie/db-dumper": "*",
-        "spatie/laravel-db-snapshots": "*",
-        "spatie/laravel-newsletter": "*",
         "spatie/laravel-permission": "*",
-        "srmklive/paypal": "*",
         "symfony/process": "*"
     },
     "require-dev": {
-        "barryvdh/laravel-debugbar": "*",
-        "barryvdh/laravel-ide-helper": "^2.15",
-        "fakerphp/faker": "*",
-        "laravel/dusk": "*",
+        "barryvdh/laravel-ide-helper": "^3.8",
         "laravel/envoy": "^2.10",
-        "laravel/telescope": "*",
         "mockery/mockery": "*",
         "nunomaduro/collision": "*",
         "orchestra/testbench": "*",
@@ -57,6 +46,11 @@
         "sort-packages": true,
         "allow-plugins": {
             "robloach/component-installer": true
+        },
+        "policy": {
+            "advisories": {
+                "block": false
+            }
         }
     },
     "extra": {

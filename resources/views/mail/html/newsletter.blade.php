@@ -23,7 +23,7 @@
         @foreach($data as $item)
             <div class="myEvent" style="margin-bottom: 20px;">
                 <h4 style="margin: 10px 0 10px 0;">
-                    {{ $item->getEventDate()->formatLocalized('%A %d.%m.%Y') }} {{ $item->getEventTime() }}
+                    {{ $item->getEventDate()->isoFormat('%A %d.%m.%Y') }} {{ $item->getEventTime() }}
                     {{ $item->getTitle() }}
                     <span class="myCategory" style="color: #0080ff;">{{ $item->getCategory()->name }}</span>
                 </h4>

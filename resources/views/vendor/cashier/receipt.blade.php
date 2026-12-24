@@ -77,7 +77,7 @@ use Stripe\InvoiceItem;
                 <br><br>
                 <strong>An:</strong> {{ $owner->stripeEmail() ?: $owner->name }}
                 <br>
-                <strong>Datum:</strong> {{ $invoice->date()->formatLocalized('%d.%m.%Y') }}
+                <strong>Datum:</strong> {{ $invoice->date()->isoFormat('%d.%m.%Y') }}
             </td>
         </tr>
         <tr valign="top">
@@ -153,8 +153,8 @@ use Stripe\InvoiceItem;
                         <tr class="row">
                             <td>Subscription ({{ $subscription->quantity }})</td>
                             <td colspan="2">
-                                {{ $subscription->startDateAsCarbon()->formatLocalized('%B %e, %Y') }} -
-                                {{ $subscription->endDateAsCarbon()->formatLocalized('%B %e, %Y') }}
+                                {{ $subscription->startDateAsCarbon()->isoFormat('%B %e, %Y') }} -
+                                {{ $subscription->endDateAsCarbon()->isoFormat('%B %e, %Y') }}
                             </td>
 
                             @if ($invoice->hasTax())

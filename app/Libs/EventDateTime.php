@@ -72,7 +72,7 @@ class EventDateTime extends Carbon
      * @param null $time
      * @param null $tz
      */
-    public function __construct($time = null, $tz = null)
+    public function __construct($datetime = 'now', $timezone = null)
     {
         $this->today    		= MyDate::getToday();
         $this->validToday    	= MyDate::getUntilValidDate();
@@ -122,7 +122,7 @@ class EventDateTime extends Carbon
          * @var $date Carbon
          */
         do {
-            $date = $start->addWeeks($weekInterval);
+            $date = $start->addWeeks((int) $weekInterval);
             $arr[] = $formated ? $date->format('Y-m-d') : $date;
         }
         while ( $date->lt($isPublic ? $this->endDate : $this->endDateIntern) );

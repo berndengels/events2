@@ -75,7 +75,7 @@
 
             </ul>
             <span class="float-end clearfix">
-            <span class="text-info">{!! $untilValidDate->formatLocalized('%A') !!} {!! $untilValidDate->format('d.m.Y H:i') !!}</span>
+            <span class="text-info">{!! $untilValidDate->isoFormat('%A') !!} {!! $untilValidDate->format('d.m.Y H:i') !!}</span>
             <a class="ml-2" href="/logout"><b>@if(auth()->user()) {{ auth()->user()->username }}@endif Logout</b><i class="ion-md-log-out ms-2"></i></a>
         </span>
 

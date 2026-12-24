@@ -1,5 +1,5 @@
 #!/bin/sh
-PHP = "/usr/local/Cellar/php@8.2/8.2.28_1/bin/php"
+PHP = "/usr/local/Cellar/php/8.4.8/bin/php"
 $PHP ./artisan cache:clear
 $PHP ./artisan config:clear
 $PHP ./artisan route:clear
