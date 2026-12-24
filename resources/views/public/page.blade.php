@@ -2,7 +2,7 @@
 
 @section('title', $data->title)
 @section('content')
-<div class="justify-content-center page mt-3">
+<div class="justify-content-center page mt-5">
     <div>
         <h3>{{ $data->title }}</h3>
         <div class="pageContent">
