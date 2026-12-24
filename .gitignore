@@ -31,3 +31,4 @@ yarn-error.log
 /public/fonts/
 /package-lock.json
 /Envoy.blade.php
+/envoy
