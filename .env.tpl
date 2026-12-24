@@ -1,15 +1,16 @@
-APP_NAME="Schokoladen Staging"
-APP_ENV=staging
-APP_KEY=
-APP_DEBUG=true
-APP_URL=https://www.schokoladen-mitte.de
-APP_DOMAIN=www.schokoladen-mitte.de
+APP_NAME="Zosch Berlin"
+APP_ENV=production
+APP_KEY=base64:pVsv+R3G6GbJuSXQt2qFxkESq56iycBwr5us6ZE3804=
+APP_DEBUG=false
+DEBUGBAR_ENABLED=false
+APP_URL=https://www.zosch-berlin.de
+APP_DOMAIN=https://www.zosch-berlin.de
 ADMIN_PASSWORD=
 REDIRECT_HTTPS=true
-SHOP=true
+SHOP=false
 TELESCOPE_ENABLED=false
 PAYPAL_ENABLED=false
-STRIPE_ENABLED=true
+STRIPE_ENABLED=false
 SHOP_EMAIL_FROM=shop@schokoladen-mitte.de
 #TELESCOPE_PATH=tele
 #TELESCOPE_DOMAIN=schoki2.test
@@ -22,13 +23,12 @@ LOGGER_EMAIL=
 #SESSION_DOMAIN=schoki2.test
 
 DB_CONNECTION=mysql
-#DB_HOST=127.0.0.1
-DB_HOST=localhost
+DB_HOST=127.0.0.1
+#DB_HOST=localhost
 DB_PORT=3306
-DB_DATABASE=schokoladen2
-DB_USERNAME=
+DB_DATABASE=zosch
+DB_USERNAME=zosch
 DB_PASSWORD=
-DB_OLD_DATABASE=schokoladen
 
 BROADCAST_DRIVER=log
 CACHE_DRIVER=file
@@ -71,7 +71,7 @@ MIX_PUSHER_APP_CLUSTER="${PUSHER_APP_CLUSTER}"
 
 EXCEPTION_TO_EMAIL_ADDRESS=
 EXCEPTION_FROM_EMAIL_ADDRESS=
-EXCEPTION_EMAIL_SUBJECT="Schoki Error"
+EXCEPTION_EMAIL_SUBJECT="Zosch Error"
 
 FORBIDDEN_ENABLED=false
 ACTIVATION_ENABLED=false
@@ -101,7 +101,7 @@ PAYPAL_LIVE_API_CERTIFICATE=
 
 PAYPAL_PAYMENT_ACTION=Sale
 PAYPAL_CURRENCY=EUR
-PAYPAL_NOTIFY_URL=https://test.schokoladen-mitte.de
+PAYPAL_NOTIFY_URL=https://www.zosch-berlin.de
 PAYPAL_LOCALE=de_DE
 PAYPAL_VALIDATE_SSL=true
 
@@ -120,11 +120,11 @@ MAILCHIMP_LIST_ID=
 MAILCHIMP_LIST_NAME="Schokoladen"
 MAILCHIMP_TEMPLATE_ID=
 
-ICAL_NAME="Schokoladen Events"
-ICAL_DESCRIPTION="Schokoladen Berlin-Mitte Veranstaltungs-Plan https://www.schokoladen-mitte.de"
-ICAL_LOCATION="Ackerstrasse 169, 10115 Berlin"
-LOCATION_LAT=52.529745
-LOCATION_LNG=13.397245
+ICAL_NAME="Zosch Events"
+ICAL_DESCRIPTION="Zosch Berlin-Mitte Veranstaltungs-Plan https://www.zosch-berlin.de"
+ICAL_LOCATION="Tucholskystr. 30, 10117 Berlin"
+LOCATION_LAT=52.526040
+LOCATION_LNG=13.393660
 
 DEFAULT_EVENT_TIME=19:00
 PAYMENT_TAX_RATE = 19
